@@ -103,13 +103,13 @@ enum ReflectionPrompt: Int, CaseIterable, Identifiable {
     var entryExamples: String {
         switch self {
         case .experience:
-            return "I went for a run; I had a nice hot shower; I messaged my friend to see how she was going; My daughter gave me an unprompted hug"
+            return "I got up early and trained despite not feeling motivated; I went to bed on time instead of staying up scrolling; I messaged my friend to see how she was going; My daughter gave me an unprompted hug"
         case .whyItWasGood:
-            return "Feeling motivated like other runners after a good run; The comfort and privilege of hot water; Knowing I checked in on a friend; Feeling loved in that hug"
+            return "I didn't rely on motivation, I kept the commitment I'd made to myself; I chose what was good for tomorrow rather than what was immediately pleasurable; I took the initiative to reach out to someone I care about; It was spontaneous, genuine and noth something I asked for"
         case .tellSomeone:
-            return "Well done on getting out for a run; Enjoy that hot shower; You’re a good friend for checking in"
+            return "Good work. You didn't feel like doing it but you did it anyway. That's discipline; Good call. You looked after tomorrow's version of yourself; That was a nice thing to do. You're a good friend; That's beautiful. Enjoy those moments"
         case .whatYouLearned:
-            return "I’m determined; I’m grateful for hot water; I have good friends; I love my kids and family"
+            return "I can choose what to do rather than being controlled by how I feel; I can make decisions based on longer-term outcomes rather than short-term impulses; I'm someone who values relationships and makes an effort to maintain them; I have a loving connection. The little interactions I have with her matter"
         }
     }
 

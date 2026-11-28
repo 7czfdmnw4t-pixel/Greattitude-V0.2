@@ -76,7 +76,7 @@ struct HomeView: View {
                     .buttonStyle(SecondaryActionStyle())
                 }
 
-                Text("Greattitude keeps up to 10 experiences. When you add a new one, the oldest is replaced — so revisiting often matters.")
+                Text("Greattitude keeps up to 10 experiences. When you add a new one, the oldest is replaced so revisiting often matters.")
                     .font(.system(size: 13))
                     .multilineTextAlignment(.center)
                     .foregroundStyle(GreattitudeTheme.inkMuted)
@@ -147,7 +147,7 @@ struct AboutSheet: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    Text("Processing positive experiences — really noticing them, writing them down, and remembering how they felt — helps rewire how you see yourself and builds self-esteem from real moments, not empty affirmations.")
+                    Text("Processing positive experiences means really noticing them, writing them down, and remembering how they felt. This helps rewire how you see yourself and builds self-esteem from real moments, not empty affirmations.")
                         .font(.system(size: 16))
                         .foregroundStyle(GreattitudeTheme.ink)
                         .lineSpacing(4)
@@ -157,9 +157,9 @@ struct AboutSheet: View {
                         .foregroundStyle(GreattitudeTheme.ink)
                         .lineSpacing(4)
 
-                    Text("The app keeps up to 10 experiences. When you add a new one, the oldest is replaced with the newest — so revisiting often matters before an experience drops off the list.")
-                        .font(.system(size: 15))
-                        .foregroundStyle(GreattitudeTheme.inkMuted)
+                    Text("The app keeps up to 10 experiences. When you add a new one, the oldest is replaced with the newest. Revisiting often matters before an experience drops off the list.")
+                        .font(.system(size: 16))
+                        .foregroundStyle(GreattitudeTheme.ink)
                         .lineSpacing(4)
                 }
                 .padding(24)
@@ -187,7 +187,7 @@ struct PrivacySheet: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    Text("Your experiences and reminder settings are stored only locally on this device, inside the Greattitude app. They are not shared or sent anywhere else.")
+                    Text("The experiences you enter are stored only locally on this device, inside the Greattitude app. They are not shared, stored or sent anywhere else.")
                         .font(.system(size: 16))
                         .foregroundStyle(GreattitudeTheme.ink)
                         .lineSpacing(4)
